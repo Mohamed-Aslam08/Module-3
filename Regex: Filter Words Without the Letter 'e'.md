@@ -14,7 +14,15 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+items=['goal','new','user','sit','eat','dinner']
+
+result=[x for x in items if 'e' not in x]
+
+print(result)
+
 ## Output
+[goal,sit]
+
 
 ## Result
+Successfully wrote a Python program to check whether the given  list, filter all elements that do not contain e.
